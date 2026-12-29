@@ -1,32 +1,37 @@
 # EduPresent
 
-> ช่องทางดาวน์โหลด MSI สำหรับ Windows และฟีดอัปเดต Stable อย่างเป็นทางการของ EduPresent
+ช่องทางดาวน์โหลดตัวติดตั้ง Stable สำหรับ Windows และฟีดอัปเดตอย่างเป็นทางการของ EduPresent
 
 | รายการ | สถานะ |
 |---|---|
-| ระบบปฏิบัติการ | Windows |
+| รุ่นล่าสุด | [0.19.4](https://github.com/kackker/EduPresent-downloads/releases/tag/v0.19.4) |
+| ระบบปฏิบัติการ | Windows x64 |
 | ตัวติดตั้ง | MSI |
-| รุ่นที่เผยแพร่ล่าสุด | ยังไม่มี |
 
 ## ดาวน์โหลด
 
-[เปิดหน้า Releases ของ EduPresent](https://github.com/kackker/EduPresent-downloads/releases)
+[ดาวน์โหลด EduPresent 0.19.4 สำหรับ Windows x64](https://github.com/kackker/EduPresent-downloads/releases/download/v0.19.4/EduPresent-0.19.4-windows-x64.msi)
 
-ขณะนี้ยังไม่มี Release สาธารณะหรือไฟล์ MSI ให้ดาวน์โหลดและติดตั้ง เมื่อมีรุ่นเผยแพร่แล้ว ให้เลือก MSI รุ่น Stable ที่ตรงกับสถาปัตยกรรม Windows ของเครื่อง และตรวจค่า SHA-256 จาก `SHA256SUMS.txt` ก่อนเปิดตัวติดตั้ง
+หน้า [Releases](https://github.com/kackker/EduPresent-downloads/releases) มีไฟล์ MSI, SHA256SUMS.txt และ RELEASE_NOTES.md สำหรับแต่ละรุ่น
 
-## ติดตั้งและตรวจสอบไฟล์
+## ตรวจสอบและติดตั้ง
 
-1. ดาวน์โหลด MSI จากหน้า Releases ของรีโพนี้เท่านั้น
-2. ตรวจว่าไฟล์ MSI มีชื่อและสถาปัตยกรรมตรงกับรุ่นที่ต้องการ
-3. เปรียบเทียบค่า SHA-256 ใน `SHA256SUMS.txt` กับไฟล์ MSI ที่ดาวน์โหลด
-4. เปิด MSI แล้วทำตามขั้นตอนบนหน้าจอ
+1. ดาวน์โหลด MSI และ SHA256SUMS.txt จาก Release เดียวกัน
+2. เปิด PowerShell ในโฟลเดอร์ที่ดาวน์โหลด แล้วใช้คำสั่งต่อไปนี้
 
-อย่าใช้ ZIP/TAR ที่ GitHub สร้างอัตโนมัติจาก tag ของรีโพนี้แทนตัวติดตั้ง
+   `powershell
+   Get-FileHash .\EduPresent-0.19.4-windows-x64.msi -Algorithm SHA256
+   `
+
+3. เปรียบเทียบกับ SHA-256 ในไฟล์รายการตรวจสอบ
+4. เปิด MSI และเลือกติดตั้งเฉพาะบัญชีนี้หรือทุกคนในเครื่อง
+
+SHA-256 ของรุ่น 0.19.4 คือ FF2AF8181A174F4EF0D2849C3BBDC44BCC6765B9588E2F4067754BCC4477D611
+
+ตัวติดตั้งรุ่นนี้ยังไม่ได้ลงนามดิจิทัล Windows อาจแสดงคำเตือนผู้เผยแพร่ที่ไม่รู้จัก โปรดตรวจแหล่งดาวน์โหลดและแฮชก่อนดำเนินการ
 
 ## อัปเดตในแอป
 
-EduPresent รุ่น Stable ตรวจรุ่นใหม่จาก Releases ในรีโพนี้และให้ผู้ใช้เลือกดาวน์โหลดหรือติดตั้ง MSI ที่เข้ากันได้ รุ่น Nightly รับการอัปเดตผ่าน EduLauncher
+EduPresent Stable ตรวจรุ่นใหม่จาก Releases ของรีโพนี้ และแสดงผลตรวจพร้อมตัวเลือกที่เกี่ยวข้อง รุ่น Nightly รับการอัปเดตผ่าน EduLauncher
 
-## ไฟล์ในแต่ละ Release
-
-Release ที่ผู้ดูแลตรวจแล้วจะมีเฉพาะไฟล์สำหรับเผยแพร่ Windows ได้แก่ MSI, `SHA256SUMS.txt` ที่ครอบคลุม MSI และ `RELEASE_NOTES.md` ซอร์สโค้ดและไฟล์พัฒนายังคงอยู่ในรีโพส่วนตัวแยกต่างหาก รีโพนี้เป็นช่องทางดาวน์โหลดสาธารณะเท่านั้น
+ซอร์สโค้ดเก็บในรีโพส่วนตัวแยกต่างหาก รีโพนี้มีเฉพาะช่องทางดาวน์โหลดสาธารณะ
