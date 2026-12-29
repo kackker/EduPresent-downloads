@@ -2,15 +2,15 @@
 
 **โปรแกรมสร้างและแก้ไขงานนำเสนอสำหรับ Windows** พัฒนาสำหรับการเตรียมสไลด์ภาษาไทย การจัดวางเนื้อหา และการนำเสนอบนเครื่องคอมพิวเตอร์
 
-[**ดาวน์โหลด Windows x64 รุ่น 0.19.4**](https://github.com/kackker/EduPresent-downloads/releases/download/v0.19.4/EduPresent-0.19.4-windows-x64.msi) · [รายละเอียดรุ่น](https://github.com/kackker/EduPresent-downloads/releases/tag/v0.19.4) · [รุ่นที่เผยแพร่ทั้งหมด](https://github.com/kackker/EduPresent-downloads/releases)
+[**ดาวน์โหลด Windows x64 รุ่น 0.19.5**](https://github.com/kackker/EduPresent-downloads/releases/download/v0.19.5/EduPresent-0.19.5-windows-x64.msi) · [รายละเอียดรุ่น](https://github.com/kackker/EduPresent-downloads/releases/tag/v0.19.5) · [รุ่นที่เผยแพร่ทั้งหมด](https://github.com/kackker/EduPresent-downloads/releases)
 
 | รายการ | ข้อมูลรุ่นที่เผยแพร่ |
 |---|---|
-| รุ่น Stable | 0.19.4 |
+| รุ่น Stable | 0.19.5 |
 | ระบบ | Windows x64 |
 | รูปแบบ | MSI |
-| ความสมบูรณ์ของไฟล์ | [SHA256SUMS.txt](https://github.com/kackker/EduPresent-downloads/releases/download/v0.19.4/SHA256SUMS.txt) |
-| บันทึกการเปลี่ยนแปลง | [RELEASE_NOTES.md](https://github.com/kackker/EduPresent-downloads/releases/download/v0.19.4/RELEASE_NOTES.md) |
+| ความสมบูรณ์ของไฟล์ | [SHA256SUMS.txt](https://github.com/kackker/EduPresent-downloads/releases/download/v0.19.5/SHA256SUMS.txt) |
+| บันทึกการเปลี่ยนแปลง | [RELEASE_NOTES.md](https://github.com/kackker/EduPresent-downloads/releases/download/v0.19.5/RELEASE_NOTES.md) |
 
 ## สิ่งที่ทำได้
 
@@ -22,6 +22,12 @@
 
 ควรเปิดตรวจสไลด์ที่นำเข้าจาก PowerPoint และไฟล์ที่ส่งออกก่อนนำไปใช้งานจริง โดยเฉพาะฟอนต์ การจัดวาง และภาพเคลื่อนไหว การส่งออก `.ppt` รุ่นเก่าต้องใช้ LibreOffice และ Python ที่เข้ากับ UNO เพิ่มเติม
 
+## สิ่งที่เปลี่ยนในรุ่น 0.19.5
+
+- ปรับข้อความตัวอย่างบนสไลด์เริ่มต้นให้แสดงภาษาไทยตามภาษาของส่วนติดต่อ โดยคงข้อความที่ผู้ใช้พิมพ์เอง
+- แสดงผลตรวจอัปเดตในกล่องข้อความของ Windows พร้อมชื่อและไอคอน EduPresent สถานะจะอ้างอิงผลตรวจจากช่องเผยแพร่จริง
+- ดูรายการเปลี่ยนแปลงและข้อจำกัดเพิ่มเติมได้ใน [บันทึกรุ่น 0.19.5](https://github.com/kackker/EduPresent-downloads/releases/download/v0.19.5/RELEASE_NOTES.md)
+
 ## ความต้องการระบบ
 
 - Windows บนเครื่องสถาปัตยกรรม x64
@@ -32,18 +38,18 @@
 
 ## ดาวน์โหลดและตรวจสอบไฟล์
 
-1. เปิด [Release 0.19.4](https://github.com/kackker/EduPresent-downloads/releases/tag/v0.19.4)
-2. ดาวน์โหลด `EduPresent-0.19.4-windows-x64.msi` และ `SHA256SUMS.txt` จากรุ่นเดียวกัน
+1. เปิด [Release 0.19.5](https://github.com/kackker/EduPresent-downloads/releases/tag/v0.19.5)
+2. ดาวน์โหลด `EduPresent-0.19.5-windows-x64.msi` และ `SHA256SUMS.txt` จากรุ่นเดียวกัน
 3. เปิด PowerShell ในโฟลเดอร์ที่ดาวน์โหลด แล้วรัน
 
 ```powershell
-Get-FileHash -LiteralPath .\EduPresent-0.19.4-windows-x64.msi -Algorithm SHA256
+Get-FileHash -LiteralPath .\EduPresent-0.19.5-windows-x64.msi -Algorithm SHA256
 ```
 
 4. เปรียบเทียบค่า Hash กับรายการใน `SHA256SUMS.txt` ค่า SHA-256 ของรุ่นนี้คือ
 
 ```text
-FF2AF8181A174F4EF0D2849C3BBDC44BCC6765B9588E2F4067754BCC4477D611
+9D0F73BD05DD354EBB5B65BA2C0B983BCBBD71E28C11D18D56D87D2A8CB066D7
 ```
 
 หากค่าไม่ตรงกัน ให้ดาวน์โหลดใหม่จากหน้า Release ทางการ ตัวติดตั้งรุ่นนี้ยังไม่ได้ลงนามดิจิทัล Windows อาจแจ้งผู้เผยแพร่ที่ไม่รู้จัก โปรดตรวจแหล่งที่มาและค่าแฮชก่อนตัดสินใจติดตั้ง
