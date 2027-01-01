@@ -2,31 +2,33 @@
 
 **โปรแกรมสร้างและแก้ไขงานนำเสนอสำหรับ Windows** พัฒนาสำหรับการเตรียมสไลด์ภาษาไทย การจัดวางเนื้อหา และการนำเสนอบนเครื่องคอมพิวเตอร์
 
-[**ดาวน์โหลด Windows x64 รุ่น 0.19.5**](https://github.com/kackker/EduPresent-downloads/releases/download/v0.19.5/EduPresent-0.19.5-windows-x64.msi) · [รายละเอียดรุ่น](https://github.com/kackker/EduPresent-downloads/releases/tag/v0.19.5) · [รุ่นที่เผยแพร่ทั้งหมด](https://github.com/kackker/EduPresent-downloads/releases)
+[**ดาวน์โหลด Windows x64 รุ่น 0.19.6**](https://github.com/kackker/EduPresent-downloads/releases/download/v0.19.6/EduPresent-0.19.6-windows-x64.msi) · [รายละเอียดรุ่น](https://github.com/kackker/EduPresent-downloads/releases/tag/v0.19.6) · [รุ่นที่เผยแพร่ทั้งหมด](https://github.com/kackker/EduPresent-downloads/releases)
 
 | รายการ | ข้อมูลรุ่นที่เผยแพร่ |
 |---|---|
-| รุ่น Stable | 0.19.5 |
+| รุ่น Stable | 0.19.6 |
 | ระบบ | Windows x64 |
 | รูปแบบ | MSI |
-| ความสมบูรณ์ของไฟล์ | [SHA256SUMS.txt](https://github.com/kackker/EduPresent-downloads/releases/download/v0.19.5/SHA256SUMS.txt) |
-| บันทึกการเปลี่ยนแปลง | [RELEASE_NOTES.md](https://github.com/kackker/EduPresent-downloads/releases/download/v0.19.5/RELEASE_NOTES.md) |
+| ความสมบูรณ์ของไฟล์ | [SHA256SUMS.txt](https://github.com/kackker/EduPresent-downloads/releases/download/v0.19.6/SHA256SUMS.txt) |
+| บันทึกการเปลี่ยนแปลง | [RELEASE_NOTES.md](https://github.com/kackker/EduPresent-downloads/releases/download/v0.19.6/RELEASE_NOTES.md) |
 
 ## สิ่งที่ทำได้
 
 - สร้าง เปิด แก้ไข และบันทึกงานนำเสนอในรูปแบบ `.deckcraft` และทำงานกับไฟล์ `.pptx`
 - จัดการสไลด์ กล่องข้อความ รูปร่าง รูปภาพ และรูปแบบงานนำเสนอผ่านเมนูเครื่องมือ
 - เปิดหลายงานในหน้าต่างเดียว สลับงานด้วยแท็บ และใช้มุมมองสำหรับนำเสนอ
-- พิมพ์ข้อความไทยได้ตามที่ป้อนเป็นค่าเริ่มต้น เลือกแปลงเลขไทยกับเลขอารบิกได้จากเมนูแปลงเลข
+- คงเลขตามที่พิมพ์ทุกครั้งที่เปิดโปรแกรม เลือกแปลงเลขไทยกับเลขอารบิกได้จากเมนูแปลงเลขในรอบที่ใช้งาน
 - ส่งออกงานในรูปแบบที่รองรับ เช่น PDF และภาพ ผลลัพธ์อาจแตกต่างตามฟอนต์ เอฟเฟกต์ และองค์ประกอบของไฟล์ต้นฉบับ
 
 ควรเปิดตรวจสไลด์ที่นำเข้าจาก PowerPoint และไฟล์ที่ส่งออกก่อนนำไปใช้งานจริง โดยเฉพาะฟอนต์ การจัดวาง และภาพเคลื่อนไหว การส่งออก `.ppt` รุ่นเก่าต้องใช้ LibreOffice และ Python ที่เข้ากับ UNO เพิ่มเติม
 
-## สิ่งที่เปลี่ยนในรุ่น 0.19.5
+## สิ่งที่เปลี่ยนในรุ่น 0.19.6
 
-- ปรับข้อความตัวอย่างบนสไลด์เริ่มต้นให้แสดงภาษาไทยตามภาษาของส่วนติดต่อ โดยคงข้อความที่ผู้ใช้พิมพ์เอง
-- แสดงผลตรวจอัปเดตในกล่องข้อความของ Windows พร้อมชื่อและไอคอน EduPresent สถานะจะอ้างอิงผลตรวจจากช่องเผยแพร่จริง
-- ดูรายการเปลี่ยนแปลงและข้อจำกัดเพิ่มเติมได้ใน [บันทึกรุ่น 0.19.5](https://github.com/kackker/EduPresent-downloads/releases/download/v0.19.5/RELEASE_NOTES.md)
+- ตั้งค่าเริ่มต้นให้คงเลขตามที่พิมพ์ทุกครั้งที่เปิดโปรแกรม ผู้ใช้เลือกโหมดแปลงเลขเองได้
+- ปรับการตรวจอัปเดตให้ใช้แค็ตตาล็อกกลางรุ่น 2 ตรวจช่องทาง รุ่น สถาปัตยกรรม ขนาดและ SHA-256 ของไฟล์จาก Release ของ EduPresent ก่อนเสนออัปเดต
+- กล่องแจ้งผล Windows แสดงชื่อและไอคอน EduPresent เมื่อข้อมูลไม่พร้อมหรือรุ่นที่ติดตั้งใหม่กว่าแค็ตตาล็อกจะแจ้งตามผลที่ตรวจได้ การซิงก์แค็ตตาล็อกอาจใช้เวลาสักครู่
+- รุ่นนี้ยังไม่ได้ลงนามดิจิทัล การตรวจ SHA-256 ยืนยันความตรงกันของไฟล์กับรายการเผยแพร่ และไม่ได้ยืนยันตัวผู้เผยแพร่
+- ดู [บันทึกรุ่น 0.19.6](https://github.com/kackker/EduPresent-downloads/releases/download/v0.19.6/RELEASE_NOTES.md) เพิ่มเติม
 
 ## ความต้องการระบบ
 
@@ -38,18 +40,18 @@
 
 ## ดาวน์โหลดและตรวจสอบไฟล์
 
-1. เปิด [Release 0.19.5](https://github.com/kackker/EduPresent-downloads/releases/tag/v0.19.5)
-2. ดาวน์โหลด `EduPresent-0.19.5-windows-x64.msi` และ `SHA256SUMS.txt` จากรุ่นเดียวกัน
+1. เปิด [Release 0.19.6](https://github.com/kackker/EduPresent-downloads/releases/tag/v0.19.6)
+2. ดาวน์โหลด `EduPresent-0.19.6-windows-x64.msi` และ `SHA256SUMS.txt` จากรุ่นเดียวกัน
 3. เปิด PowerShell ในโฟลเดอร์ที่ดาวน์โหลด แล้วรัน
 
 ```powershell
-Get-FileHash -LiteralPath .\EduPresent-0.19.5-windows-x64.msi -Algorithm SHA256
+Get-FileHash -LiteralPath .\EduPresent-0.19.6-windows-x64.msi -Algorithm SHA256
 ```
 
 4. เปรียบเทียบค่า Hash กับรายการใน `SHA256SUMS.txt` ค่า SHA-256 ของรุ่นนี้คือ
 
 ```text
-9D0F73BD05DD354EBB5B65BA2C0B983BCBBD71E28C11D18D56D87D2A8CB066D7
+86453616DBC9A59A71C7910C16A2492B6FE9D5F0489C145A856BA402A389EB2F
 ```
 
 หากค่าไม่ตรงกัน ให้ดาวน์โหลดใหม่จากหน้า Release ทางการ ตัวติดตั้งรุ่นนี้ยังไม่ได้ลงนามดิจิทัล Windows อาจแจ้งผู้เผยแพร่ที่ไม่รู้จัก โปรดตรวจแหล่งที่มาและค่าแฮชก่อนตัดสินใจติดตั้ง
